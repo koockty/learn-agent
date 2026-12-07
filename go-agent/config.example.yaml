@@ -1,0 +1,6 @@
+# 留空时使用 OpenAI 官方地址 https://api.openai.com/v1。
+base_url: ""
+# 填写模型服务提供的 API Key。兼容服务无需认证时可以留空。
+api_key: ""
+# 填写服务商提供的、支持工具调用的模型 ID。
+model: ""
